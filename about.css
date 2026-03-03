@@ -1,0 +1,117 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display: flex;
+    align-items: center;
+    padding: 15px 60px;
+    background-color: #0f3b46;
+    position: relative;   /* important */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* ABOUT SECTION BACKGROUND */
+.about-section {
+    position: relative;
+    background: url("images/travel-bg.jpg") no-repeat center center/cover;
+    min-height: 100vh;
+    padding: 80px 100px;
+    color: white;
+}
+
+
+/* SOCIAL ICONS */
+.social-icons {
+    position: absolute;
+    left: 30px;
+    top: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    font-size: 22px;
+}
+
+
+/* ABOUT CONTENT */
+.about-content h1 {
+    font-size: 80px;
+    margin-bottom: 30px;
+}
+
+.about-text {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 30px;
+    width: 75%;
+    line-height: 1.6;
+    border-radius: 5px;
+}
+
+
+/* TEAM SECTION */
+.team-section {
+    margin-top: 100px;
+}
+
+.team-title {
+    font-size: 60px;
+    margin-bottom: 40px;
+}
+
+.team-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.team-member {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+    width: 30%;
+}
+
+.profile-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.team-member h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.team-member p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.team-member button {
+    background-color: #1b6c7a;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.team-member button:hover {
+    background-color: #28a7c0;
+}
